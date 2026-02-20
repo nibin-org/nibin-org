@@ -16,27 +16,38 @@
 
 ## What I do
 
-I'm a **UI Engineer with 5+ years of experience** specialising in one thing: taking a Figma design and turning it into flawless, production-ready UI — pixel-perfect, token-driven, and component-first.
+I'm a **UI Engineer with 5+ years of experience** working purely at the UI layer — no business logic, no API integration. Just the craft of translating Figma designs into flawless, production-ready interfaces with the precision engineers respect and the polish designers love.
 
-I work **exclusively at the UI layer**. No business logic, no API integration. Just the craft of building what designers intend — with the precision engineers respect.
+I do two things really well:
 
-**My pipeline looks like this:**
+---
 
+## 🏗️ UI Implementation — Building what designers create
+
+I've delivered **80+ production UIs** — static websites, e-commerce platforms, landing pages, and marketing sites — all pixel-perfect from Figma, fully responsive, cross-browser, and mobile-first.
+
+- Static & e-commerce websites built with HTML5, CSS3, SCSS, TailwindCSS
+- Smooth, performant animations using GSAP and AOS
+- Interactive carousels and sliders with Swiper.js
+- React/Next.js component-level UI using libraries like Reactstrap
+- Mobile-first, cross-device responsive layouts
+- Lighthouse performance scores optimised from 60 → **95**
+
+---
+
+## 🎨 Design Systems — Bridging Figma to code at scale
+
+For larger product teams, I architect the **design system layer** — the infrastructure that makes UI consistent, scalable, and maintainable across an entire product.
+
+**My pipeline:**
 ```
 Figma Design  →  Design Tokens (Token Studio)  →  JSON  →  Storybook  →  React/Next.js Components
 ```
 
----
-
-## Specialisation
-
-| Area | What I bring |
-|---|---|
-| 🎨 **Design Systems** | Token-driven architecture, Figma → code pipelines, scalable SCSS systems |
-| 🧩 **Component Libraries** | React/Next.js UI components using Reactstrap, Storybook documentation |
-| 🪙 **Design Tokens** | Figma Token Studio → JSON → CSS variables → live component theming |
-| ⚡ **UI Performance** | Lighthouse scores from 60 → 95, SEO-compliant markup, mobile-first |
-| 💅 **UI Implementation** | Pixel-perfect Figma-to-code, GSAP animations, responsive layouts |
+- Token-driven architecture via Figma Token Studio → GitHub pipeline
+- Reusable React/Next.js component libraries documented in Storybook
+- Scalable SCSS architecture that eliminates styling conflicts
+- CSS variable systems driven entirely by design tokens
 
 ---
 
@@ -61,11 +72,11 @@ Figma Design  →  Design Tokens (Token Studio)  →  JSON  →  Storybook  → 
 ```js
 const nibin = {
   role:        "UI Engineer",
-  focus:       "Design Systems & Component Libraries",
-  ui:          ["React.js", "Next.js", "Reactstrap"],
-  styling:     ["SCSS/SASS", "TailwindCSS", "CSS Variables", "Token-driven CSS"],
-  designTools: ["Figma", "Token Studio", "Storybook"],
+  focus:       "UI Implementation & Design Systems",
+  ui:          ["React.js", "Next.js", "Reactstrap", "HTML5"],
+  styling:     ["SCSS/SASS", "TailwindCSS", "CSS3", "Token-driven CSS"],
   animation:   ["GSAP", "AOS", "Swiper.js"],
+  designTools: ["Figma", "Token Studio", "Storybook"],
   workflow:    ["Git", "Agile/Sprints", "ClickUp", "Linear"],
   currently:   "Open to UI Engineer / Design System roles 🟢"
 };
@@ -75,14 +86,20 @@ const nibin = {
 
 ## Career Snapshot
 
-- **Quintet Solutions** — Frontend/UI Engineer *(Aug 2023 – Present)*
-  Architected token-driven design system with Figma → GitHub pipeline; built and maintained React/Next.js Storybook component library
+- **Quintet Solutions** — UI Engineer *(Aug 2023 – Present)*
+  Architected token-driven design system with Figma → GitHub pipeline; built and maintained React/Next.js Storybook component library; improved Lighthouse scores 60 → 95
 
 - **Intersmart Solutions** — UI Developer *(Aug 2022 – Aug 2023)*
-  Delivered 50+ responsive websites; GSAP animations, cross-browser compatibility
+  Delivered 50+ fully responsive static and e-commerce websites; GSAP animations; cross-browser compatibility
 
 - **Pentacodes IT Solutions** — UI Developer *(Jan 2022 – Aug 2022)*
-  Introduced SCSS architecture; implemented Git workflow for team
+  Delivered 20+ static and e-commerce projects; introduced SCSS architecture; implemented Git workflow
+
+- **Pemmin Dyad** — UI Developer *(Aug 2021 – Dec 2021)*
+  Delivered 10+ projects including in-house tools
+
+- **Medizome Healthlink** — Junior Web Developer *(Jul 2020 – Jul 2021)*
+  Maintained company websites; recognised twice as Best Employee of the Month
 
 ---
 
